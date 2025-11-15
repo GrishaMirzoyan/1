@@ -1,0 +1,104 @@
+.multiple-choice {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.question {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.question h3 {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+  color: #3c3c3c;
+}
+
+.russian-text {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #1cb0f6;
+  margin: 20px 0;
+  padding: 20px;
+  background: #f7f7f7;
+  border-radius: 12px;
+}
+
+.options {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.option-button {
+  padding: 18px 24px;
+  font-size: 1.1rem;
+  border: 2px solid #e5e5e5;
+  border-radius: 12px;
+  background: white;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-weight: 500;
+}
+
+.option-button:hover:not(:disabled) {
+  border-color: #1cb0f6;
+  background: #f0f9ff;
+  transform: translateY(-2px);
+}
+
+.option-button:disabled {
+  cursor: not-allowed;
+}
+
+.option-button.correct {
+  background: #58cc02;
+  color: white;
+  border-color: #58cc02;
+}
+
+.option-button.incorrect {
+  background: #ff4b4b;
+  color: white;
+  border-color: #ff4b4b;
+}
+
+.feedback {
+  margin-top: 20px;
+  padding: 16px 20px;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  animation: slideIn 0.3s ease;
+}
+
+.feedback.success {
+  background: #d7ffb8;
+  color: #58a700;
+  border: 2px solid #58cc02;
+}
+
+.feedback.error {
+  background: #ffd8d8;
+  color: #ea2b2b;
+  border: 2px solid #ff4b4b;
+}
+
+.feedback .icon {
+  font-size: 1.5rem;
+  margin-right: 12px;
+  font-weight: bold;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

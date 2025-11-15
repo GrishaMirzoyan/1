@@ -1,0 +1,100 @@
+.lesson-card {
+  background: white;
+  border: 3px solid #e5e5e5;
+  border-radius: 16px;
+  padding: 24px;
+  transition: all 0.3s;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.lesson-card:hover:not(.completed) {
+  border-color: #1cb0f6;
+  box-shadow: 0 4px 12px rgba(28, 176, 246, 0.2);
+  transform: translateY(-4px);
+}
+
+.lesson-card.completed {
+  background: #f0fdf4;
+  border-color: #58cc02;
+}
+
+.lesson-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.lesson-icon {
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, #1cb0f6 0%, #0a8fd9 100%);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  flex-shrink: 0;
+}
+
+.lesson-card.completed .lesson-icon {
+  background: linear-gradient(135deg, #58cc02 0%, #4caf00 100%);
+}
+
+.lesson-info {
+  flex: 1;
+}
+
+.lesson-title {
+  font-size: 1.3rem;
+  color: #3c3c3c;
+  margin: 0 0 6px 0;
+  font-weight: 700;
+}
+
+.lesson-exercises {
+  color: #777;
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.start-button {
+  padding: 14px 28px;
+  font-size: 1.05rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #1cb0f6 0%, #0a8fd9 100%);
+  color: white;
+  cursor: pointer;
+  transition: all 0.2s;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.start-button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(28, 176, 246, 0.4);
+}
+
+.start-button:active {
+  transform: scale(0.98);
+}
+
+.completed-badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px;
+  background: #d7ffb8;
+  border-radius: 12px;
+  color: #58a700;
+  font-weight: bold;
+  font-size: 1.05rem;
+}
+
+.badge-icon {
+  font-size: 1.5rem;
+}
